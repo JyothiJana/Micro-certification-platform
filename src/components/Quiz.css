@@ -1,0 +1,23 @@
+.quiz-container {
+  padding: 54px 0 0 0;
+  min-height: 100vh;
+  background-color: #f0b0b0;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background-image: linear-gradient(to bottom, #761499, #963ea4,#c069ce, #322159, #190f28);
+}
+.question{
+  font-size: 35px;
+  font-weight: bold;
+  color:white;
+  border:solid 2px #c069ce;
+  padding: 20px 35px;
+  border-radius: 60px;
+  background-color: #27183e;
+}
+.description{
+  color: aliceblue;
+  font-size: 20px;
+  padding-top: 30px;
+}

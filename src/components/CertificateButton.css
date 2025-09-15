@@ -1,0 +1,15 @@
+.certificate-button {
+  padding: 12px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgb(67, 67, 249);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.certificate-button:hover {
+  background-color: rgb(7, 7, 145);
+}
